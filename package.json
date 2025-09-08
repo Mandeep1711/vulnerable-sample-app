@@ -1,0 +1,18 @@
+{
+  "name": "vulnerable-sample-app",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable sample app for scanner testing (local use only).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "initdb": "node init_db.js"
+  },
+  "dependencies": {
+    "express": "4.16.0",
+    "sqlite3": "3.1.8",
+    "body-parser": "1.17.2",
+    "cookie-parser": "1.4.3",
+    "multer": "1.3.0",
+    "jsonwebtoken": "7.4.0"
+  }
+}
